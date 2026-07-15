@@ -3,62 +3,182 @@
     {
       "id": "p1",
       "scene": "office-meeting",
-      "words": ["discuss", "in front of"],
+      "words": [
+        "discuss",
+        "in front of"
+      ],
       "desc": "會議室裡，四位同事坐在會議桌旁，各自帶著筆電，其中一位年長男性正在說話、比著手勢，其他人專心聽他說明。"
     },
     {
       "id": "p2",
       "scene": "park-jogging",
-      "words": ["run", "although"],
+      "words": [
+        "run",
+        "although"
+      ],
       "desc": "公園裡，三位穿著運動服的人沿著湖邊步道慢跑，背景可以看到樹木與城市天際線。"
     },
     {
       "id": "p3",
       "scene": "restaurant-dining",
-      "words": ["share", "while"],
+      "words": [
+        "share",
+        "while"
+      ],
       "desc": "一群朋友圍坐在擺滿餐具、水杯與食物的餐桌旁用餐聊天，桌上有水壺和杯子。"
     },
     {
       "id": "p4",
       "scene": "airport-checkin",
-      "words": ["wait", "because"],
+      "words": [
+        "wait",
+        "because"
+      ],
       "desc": "機場報到大廳裡，多個報到櫃檯前旅客正在排隊等候，上方有多面顯示班機資訊的螢幕。"
     },
     {
       "id": "p5",
       "scene": "street-construction",
-      "words": ["repair", "next to"],
+      "words": [
+        "repair",
+        "road"
+      ],
       "desc": "戶外工地裡，幾位穿著背心、戴著安全帽的工人站在一堆砂石和黑色柏油旁邊工作，旁邊立著黃黑相間的路障。"
     },
     {
       "id": "p6",
       "scene": "classroom-lecture",
-      "words": ["study", "in order to"],
+      "words": [
+        "study",
+        "in order to"
+      ],
       "desc": "教室裡，許多學生坐在課桌前讀書寫字，教室後方有橘色置物櫃，牆上掛著黑板。"
     },
     {
       "id": "p7",
       "scene": "grocery-shopping",
-      "words": ["choose", "instead of"],
+      "words": [
+        "choose",
+        "instead of"
+      ],
       "desc": "超市貨架走道間，一位女士推著裝滿蔬果的購物車，面帶微笑看向鏡頭，兩側是擺滿商品的貨架。"
     },
     {
       "id": "p8",
       "scene": "waiting-room",
-      "words": ["read", "as"],
+      "words": [
+        "read",
+        "as"
+      ],
       "desc": "車廂內一排排座椅上坐著乘客，一位年長男士坐著讀報紙，前方一位年輕人低頭滑手機。"
     },
     {
       "id": "p9",
       "scene": "bus-stop",
-      "words": ["board", "despite"],
+      "words": [
+        "board",
+        "despite"
+      ],
       "desc": "戶外公車站牌前，一群穿著冬季外套的人站在玻璃候車亭旁等候，地上還有殘雪。"
     },
     {
       "id": "p10",
       "scene": "beach-relaxing",
-      "words": ["relax", "even though"],
+      "words": [
+        "relax",
+        "even though"
+      ],
       "desc": "沙灘上，一位男士坐在黃色遮陽傘下望向大海，遠方有山丘與海浪。"
+    },
+    {
+      "id": "p11",
+      "scene": "hotel-checkin",
+      "words": ["front desk", "receptionist"],
+      "desc": "飯店大廳裡，一位男士站在寫著 CHECK-IN 的櫃檯前微笑辦理入住，櫃檯後方的女性服務人員正在協助他。"
+    },
+    {
+      "id": "p12",
+      "scene": "library-reading",
+      "words": ["bookshelf", "reach"],
+      "desc": "圖書館書架走道間，一位女士一手抱著書、一手正伸手從書架上拿另一本書。"
+    },
+    {
+      "id": "p13",
+      "scene": "kitchen-cooking",
+      "words": ["stove", "add"],
+      "desc": "廚房裡，一位男士正在爐子上的平底鍋中加入食材，一旁的女士站在流理台前。"
+    },
+    {
+      "id": "p14",
+      "scene": "warehouse-forklift",
+      "words": ["forklift", "onto"],
+      "desc": "倉庫裡，一位穿著背心的工人駕駛堆高機，正把一疊貨物搬運到輸送帶上。"
+    },
+    {
+      "id": "p15",
+      "scene": "bakery-shop",
+      "words": ["tray", "hold"],
+      "desc": "一位穿著圍裙的人雙手端著一盤剛出爐的麵包捲。"
+    },
+    {
+      "id": "p16",
+      "scene": "hiking-trail",
+      "words": ["backpack", "toward"],
+      "desc": "一位戴著安全帽、背著背包的登山客，正走在佈滿岩石的山徑上，前方山頭雲霧繚繞。"
+    },
+    {
+      "id": "p17",
+      "scene": "conference-presentation",
+      "words": ["screen", "in front of"],
+      "desc": "會議室裡，一位講者站在投影幕前對著台下觀眾報告，螢幕上寫著 Business Analysis。"
+    },
+    {
+      "id": "p18",
+      "scene": "car-repair-garage",
+      "words": ["hood", "engine"],
+      "desc": "修車廠裡，一位穿著藍色工作服的技師正在打開的引擎蓋下方檢查、修理引擎。"
+    },
+    {
+      "id": "p19",
+      "scene": "farmers-market",
+      "words": ["stall", "price tag"],
+      "desc": "市場攤位上擺滿番茄、四季豆、茄子等新鮮蔬果，每一種前面都插著寫上價格的標籤。"
+    },
+    {
+      "id": "p20",
+      "scene": "swimming-pool",
+      "words": ["lane", "swim"],
+      "desc": "室內游泳池裡，一位戴著泳帽泳鏡的選手正在水道中游蝶式，池邊有裁判坐著。"
+    },
+    {
+      "id": "p21",
+      "scene": "concert-crowd",
+      "words": ["stage", "in front of"],
+      "desc": "演唱會現場，一位表演者站在舞台上，燈光四射，台下觀眾舉著手機拍攝。"
+    },
+    {
+      "id": "p22",
+      "scene": "office-phonecall",
+      "words": ["telephone", "on"],
+      "desc": "辦公室裡，一位戴眼鏡的女士坐在電腦前，一邊講電話一邊看著螢幕。"
+    },
+    {
+      "id": "p23",
+      "scene": "delivery-courier",
+      "words": ["package", "hand"],
+      "desc": "門口，一位穿著紅色制服的外送員正把一疊紙箱交給另一個人。"
+    },
+    {
+      "id": "p24",
+      "scene": "yoga-class",
+      "words": ["mat", "kneel"],
+      "desc": "瑜伽教室裡，五位學員各自跪在紅色瑜伽墊上，雙手合十做伸展動作，一位教練站在最前面帶領。"
+    },
+    {
+      "id": "p25",
+      "scene": "coffee-shop",
+      "words": ["counter", "menu"],
+      "desc": "咖啡店裡，一位員工站在櫃檯後方對顧客說明，牆上掛著手寫菜單黑板。"
     }
   ],
   "emails": [
@@ -93,6 +213,150 @@
       "sent": "February 8, 4:20 P.M.",
       "body": "We recently rearranged the seating in the office. We would like to know what you think of the new layout and whether you have any suggestions for improvement.",
       "instruction": "Respond to the e-mail. Describe your opinion of the new layout and make at least ONE suggestion."
+    },
+    {
+      "id": "e5",
+      "subject": "Library Membership Renewal Notice",
+      "from": "City Public Library",
+      "sent": "April 2, 10:00 A.M.",
+      "body": "Your library membership will expire at the end of this month. If you would like to renew, please let us know.",
+      "instruction": "Respond to the e-mail. Confirm whether you want to renew, and ask at least ONE question about the renewal process."
+    },
+    {
+      "id": "e6",
+      "subject": "Meeting Room Change",
+      "from": "Coworker, Daniel Osei",
+      "sent": "June 4, 1:12 P.M.",
+      "body": "Our 2 p.m. meeting today has been moved from Room A to Room C because of a scheduling conflict. Please let everyone on the team know.",
+      "instruction": "Respond to the e-mail. Confirm that you will pass on the message, and ask at least ONE question about the meeting."
+    },
+    {
+      "id": "e7",
+      "subject": "Update on Your Maintenance Request",
+      "from": "Property Manager, Lisa Grant",
+      "sent": "October 19, 3:30 P.M.",
+      "body": "We received your request about the broken heater. A technician can visit either tomorrow morning or Thursday afternoon.",
+      "instruction": "Respond to the e-mail. Choose one of the times and ask at least ONE question about the repair."
+    },
+    {
+      "id": "e8",
+      "subject": "Invitation to Speak at Our Workshop",
+      "from": "Event Coordinator, Mark Alvarez",
+      "sent": "January 11, 9:40 A.M.",
+      "body": "We are organizing a workshop next month on career development and would love for you to be one of our speakers.",
+      "instruction": "Respond to the e-mail. Explain whether you can accept the invitation and ask at least ONE question about the workshop."
+    },
+    {
+      "id": "e9",
+      "subject": "Your Return Request",
+      "from": "Customer Support, TechGear Store",
+      "sent": "September 6, 11:25 A.M.",
+      "body": "We have received your request to return the wireless mouse you purchased. Please confirm the reason for the return so we can process it.",
+      "instruction": "Respond to the e-mail. Explain the reason for your return and ask at least ONE question about the refund process."
+    },
+    {
+      "id": "e10",
+      "subject": "Parking Lot Closure Next Week",
+      "from": "Building Management",
+      "sent": "November 2, 8:50 A.M.",
+      "body": "The parking lot will be closed for repaving from Monday to Wednesday next week. Please make alternative arrangements.",
+      "instruction": "Respond to the e-mail. Explain how this affects you and ask at least ONE question about alternative parking."
+    },
+    {
+      "id": "e11",
+      "subject": "Welcome to the Team!",
+      "from": "HR Department",
+      "sent": "August 14, 4:05 P.M.",
+      "body": "Congratulations on joining our company! Your orientation session is scheduled for your first day. Please let us know if you have any dietary restrictions for lunch.",
+      "instruction": "Respond to the e-mail. Answer the question about dietary restrictions and ask at least ONE question about your first day."
+    },
+    {
+      "id": "e12",
+      "subject": "Feedback on the Cafeteria Menu",
+      "from": "Facilities Team",
+      "sent": "December 1, 2:15 P.M.",
+      "body": "We are planning to update the office cafeteria menu and would like your feedback on what dishes to add or remove.",
+      "instruction": "Respond to the e-mail. Give your opinion about the current menu and make at least ONE suggestion."
+    },
+    {
+      "id": "e13",
+      "subject": "Reminder — Parking Permit Renewal",
+      "from": "Building Management Office",
+      "sent": "April 2, 10:00 A.M.",
+      "body": "This is a reminder that your parking permit will expire at the end of this month. Please let us know if you would like to renew it.",
+      "instruction": "Respond to the e-mail. Confirm whether you want to renew your permit, and ask at least ONE question about the renewal process."
+    },
+    {
+      "id": "e14",
+      "subject": "Invitation to Speak at Career Day",
+      "from": "Career Center, Lincoln High School",
+      "sent": "September 10, 1:30 P.M.",
+      "body": "We are organizing a Career Day for our students next month and would love to have you speak about your profession. Would you be interested in joining us?",
+      "instruction": "Respond to the e-mail. Say whether you can participate, and ask at least ONE question about the event."
+    },
+    {
+      "id": "e15",
+      "subject": "Missing Item in Your Delivery",
+      "from": "Customer, Lauren Kim",
+      "sent": "August 19, 3:05 P.M.",
+      "body": "I just opened the package I received today, but one of the items I ordered was missing. Could you help me resolve this?",
+      "instruction": "Respond to the e-mail. Apologize for the problem, and explain what you will do to fix it."
+    },
+    {
+      "id": "e16",
+      "subject": "Request to Reschedule Our Meeting",
+      "from": "Client, Marcus Webb",
+      "sent": "January 15, 9:40 A.M.",
+      "body": "Something has come up and I won't be able to make our meeting on Thursday. Could we find another time?",
+      "instruction": "Respond to the e-mail. Suggest a new time, and ask at least ONE question to confirm the details."
+    },
+    {
+      "id": "e17",
+      "subject": "New Parking Garage Opening",
+      "from": "City Transportation Department",
+      "sent": "June 5, 11:15 A.M.",
+      "body": "We are pleased to announce that a new parking garage will open near the city center next month. We would like your feedback on our proposed pricing plan.",
+      "instruction": "Respond to the e-mail. Give your opinion of the plan, and ask at least ONE question about it."
+    },
+    {
+      "id": "e18",
+      "subject": "Invitation to Join a Book Club",
+      "from": "Neighbor, Elena Ruiz",
+      "sent": "October 3, 6:50 P.M.",
+      "body": "A few of us in the building are starting a monthly book club and wanted to see if you'd like to join. We meet on the first Saturday of each month.",
+      "instruction": "Respond to the e-mail. Say whether you are interested, and make at least ONE suggestion for the group."
+    },
+    {
+      "id": "e19",
+      "subject": "Problem With the Conference Room Booking System",
+      "from": "IT Support",
+      "sent": "March 21, 8:25 A.M.",
+      "body": "We heard that some employees have had trouble booking conference rooms using the new system. Could you describe what happened when you tried?",
+      "instruction": "Respond to the e-mail. Describe a problem you experienced, and ask at least ONE question about a solution."
+    },
+    {
+      "id": "e20",
+      "subject": "Volunteer Opportunity at the Animal Shelter",
+      "from": "City Animal Shelter",
+      "sent": "July 8, 2:10 P.M.",
+      "body": "Our shelter is looking for volunteers to help walk dogs and assist with adoption events on weekends. Would you be interested in helping out?",
+      "instruction": "Respond to the e-mail. Say whether you would like to volunteer, and ask at least ONE question about the schedule."
+    },
+    {
+      "id": "e21",
+      "subject": "Your Feedback on Our Mobile App",
+      "from": "Product Team, QuickPay App",
+      "sent": "November 12, 4:45 P.M.",
+      "body": "We recently updated our mobile app and would love to hear your thoughts. What do you think of the new design?",
+      "instruction": "Respond to the e-mail. Give your opinion of the update, and make at least ONE suggestion for improvement."
+    },
+    {
+      "id": "e22",
+      "subject": "Change in Office Hours",
+      "from": "Human Resources",
+      "sent": "December 1, 9:00 A.M.",
+      "body": "Starting next month, the office will open one hour earlier and close one hour earlier. Please let us know if this change will cause any difficulties for you.",
+      "instruction": "Respond to the e-mail. Explain how this change affects you, and ask at least ONE question about it."
     }
   ],
   "essays": [
@@ -115,6 +379,46 @@
     {
       "id": "s5",
       "prompt": "There are many ways to keep up with the news: television, newspapers, and social media. What do you think is the best way to get the news? Give reasons or examples to support your opinion."
+    },
+    {
+      "id": "s6",
+      "prompt": "Some people believe that students should be required to wear school uniforms. Others believe students should be allowed to choose what they wear. Which do you think is better? Use specific reasons and examples to support your opinion."
+    },
+    {
+      "id": "s7",
+      "prompt": "Do you agree or disagree with the following statement: Advertising has a positive influence on people's buying decisions. Use specific reasons and examples to support your opinion."
+    },
+    {
+      "id": "s8",
+      "prompt": "Some people prefer to travel to a new place every time they go on vacation. Others prefer to return to the same place. Which do you prefer? Use specific reasons and examples to support your opinion."
+    },
+    {
+      "id": "s9",
+      "prompt": "Do you agree or disagree with the following statement: It is better to work for one company for your whole career than to change companies every few years. Use specific reasons and examples to support your answer."
+    },
+    {
+      "id": "s10",
+      "prompt": "There are many ways to stay healthy: eating well, exercising regularly, and getting enough sleep. Which do you think is the most important? Give reasons or examples to support your opinion."
+    },
+    {
+      "id": "s11",
+      "prompt": "Some people think city governments should spend more money on public transportation. Others think the money should be spent on building more roads. Which do you think is a better use of the money? Use specific reasons and examples to support your opinion."
+    },
+    {
+      "id": "s12",
+      "prompt": "Do you agree or disagree with the following statement: Meetings are more productive when they are held in person rather than online. Use specific reasons and examples to support your answer."
+    },
+    {
+      "id": "s13",
+      "prompt": "Some people prefer to save their money for the future. Others prefer to spend their money on things they enjoy now. Which do you prefer? Use specific reasons and examples to support your opinion."
+    },
+    {
+      "id": "s14",
+      "prompt": "Do you agree or disagree with the following statement: Employees should be evaluated based on individual performance rather than team performance. Use specific reasons and examples to support your answer."
+    },
+    {
+      "id": "s15",
+      "prompt": "There are many qualities that make a good leader: honesty, intelligence, and the ability to communicate well. Which quality do you think is most important? Give reasons or examples to support your opinion."
     }
   ]
 }
