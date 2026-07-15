@@ -1,0 +1,15 @@
+{
+  "name": "toeic-writing-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TOEIC Writing 模擬測驗與即時 AI 評分系統",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}

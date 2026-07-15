@@ -1,0 +1,120 @@
+{
+  "pictures": [
+    {
+      "id": "p1",
+      "scene": "office-meeting",
+      "words": ["discuss", "in front of"],
+      "desc": "會議室裡，四位同事坐在會議桌旁，各自帶著筆電，其中一位年長男性正在說話、比著手勢，其他人專心聽他說明。"
+    },
+    {
+      "id": "p2",
+      "scene": "park-jogging",
+      "words": ["run", "although"],
+      "desc": "公園裡，三位穿著運動服的人沿著湖邊步道慢跑，背景可以看到樹木與城市天際線。"
+    },
+    {
+      "id": "p3",
+      "scene": "restaurant-dining",
+      "words": ["share", "while"],
+      "desc": "一群朋友圍坐在擺滿餐具、水杯與食物的餐桌旁用餐聊天，桌上有水壺和杯子。"
+    },
+    {
+      "id": "p4",
+      "scene": "airport-checkin",
+      "words": ["wait", "because"],
+      "desc": "機場報到大廳裡，多個報到櫃檯前旅客正在排隊等候，上方有多面顯示班機資訊的螢幕。"
+    },
+    {
+      "id": "p5",
+      "scene": "street-construction",
+      "words": ["repair", "next to"],
+      "desc": "戶外工地裡，幾位穿著背心、戴著安全帽的工人站在一堆砂石和黑色柏油旁邊工作，旁邊立著黃黑相間的路障。"
+    },
+    {
+      "id": "p6",
+      "scene": "classroom-lecture",
+      "words": ["study", "in order to"],
+      "desc": "教室裡，許多學生坐在課桌前讀書寫字，教室後方有橘色置物櫃，牆上掛著黑板。"
+    },
+    {
+      "id": "p7",
+      "scene": "grocery-shopping",
+      "words": ["choose", "instead of"],
+      "desc": "超市貨架走道間，一位女士推著裝滿蔬果的購物車，面帶微笑看向鏡頭，兩側是擺滿商品的貨架。"
+    },
+    {
+      "id": "p8",
+      "scene": "waiting-room",
+      "words": ["read", "as"],
+      "desc": "車廂內一排排座椅上坐著乘客，一位年長男士坐著讀報紙，前方一位年輕人低頭滑手機。"
+    },
+    {
+      "id": "p9",
+      "scene": "bus-stop",
+      "words": ["board", "despite"],
+      "desc": "戶外公車站牌前，一群穿著冬季外套的人站在玻璃候車亭旁等候，地上還有殘雪。"
+    },
+    {
+      "id": "p10",
+      "scene": "beach-relaxing",
+      "words": ["relax", "even though"],
+      "desc": "沙灘上，一位男士坐在黃色遮陽傘下望向大海，遠方有山丘與海浪。"
+    }
+  ],
+  "emails": [
+    {
+      "id": "e1",
+      "subject": "Welcome to Riverside Fitness Center!",
+      "from": "Riverside Fitness Center",
+      "sent": "March 3, 9:15 A.M.",
+      "body": "Welcome to Riverside Fitness Center! We're excited to have you as a new member. If there's anything you'd like to know about our facilities or classes, please don't hesitate to contact us.",
+      "instruction": "Respond to the e-mail. In your response, make at least TWO requests for information."
+    },
+    {
+      "id": "e2",
+      "subject": "Delay With Your Recent Order",
+      "from": "Customer Service, BrightHome Store",
+      "sent": "May 14, 2:47 P.M.",
+      "body": "We are writing to let you know that your recent order (#5521) has been delayed and will now arrive about a week later than expected. We apologize for any inconvenience this may cause.",
+      "instruction": "Respond to the e-mail. In your response, explain how this affects you and ask at least ONE question about your order."
+    },
+    {
+      "id": "e3",
+      "subject": "Team Building Day — June 12",
+      "from": "Coworker, Priya Nair",
+      "sent": "May 30, 11:02 A.M.",
+      "body": "Our department is organizing a team building day on June 12. It will include outdoor activities and lunch together. Let me know if you're able to join us.",
+      "instruction": "Respond to the e-mail. Confirm whether you will attend, and make at least ONE request for information."
+    },
+    {
+      "id": "e4",
+      "subject": "Feedback on the New Office Layout",
+      "from": "Office Manager, Tom Reyes",
+      "sent": "February 8, 4:20 P.M.",
+      "body": "We recently rearranged the seating in the office. We would like to know what you think of the new layout and whether you have any suggestions for improvement.",
+      "instruction": "Respond to the e-mail. Describe your opinion of the new layout and make at least ONE suggestion."
+    }
+  ],
+  "essays": [
+    {
+      "id": "s1",
+      "prompt": "Some people prefer to work for a large company. Others prefer to work for a small company. Which do you prefer? Use specific reasons and examples to support your opinion."
+    },
+    {
+      "id": "s2",
+      "prompt": "Do you agree or disagree with the following statement: Technology has made people's lives more convenient than inconvenient. Use specific reasons and examples to support your opinion."
+    },
+    {
+      "id": "s3",
+      "prompt": "Some people think that employees should be allowed to work from home. Others believe employees should always work in the office. Which do you think is better? Use specific reasons and details to support your answer."
+    },
+    {
+      "id": "s4",
+      "prompt": "Do you agree or disagree with the following statement: It is more important for students to study science and technology than to study history and social studies. Use specific reasons and examples to support your answer."
+    },
+    {
+      "id": "s5",
+      "prompt": "There are many ways to keep up with the news: television, newspapers, and social media. What do you think is the best way to get the news? Give reasons or examples to support your opinion."
+    }
+  ]
+}

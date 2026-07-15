@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TOEIC Writing 模擬測驗</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header id="top-bar">
+  <div class="brand">TOEIC<span>Writing</span> 模擬測驗</div>
+  <div id="timer-box" class="hidden">
+    <span id="timer-label">剩餘時間</span>
+    <span id="timer-clock">00:00</span>
+  </div>
+</header>
+
+<main id="app">
+
+  <!-- 開始畫面 -->
+  <section id="screen-start" class="screen">
+    <h1>TOEIC Writing 模擬測驗</h1>
+    <p class="lead">完全比照官方多益寫作測驗架構，全程計時、時間到自動結束並即時 AI 評分。</p>
+
+    <div class="structure-cards">
+      <div class="card">
+        <h3>Part 1　看圖造句</h3>
+        <p>5 題・共 8 分鐘</p>
+        <p class="muted">依圖片內容，使用兩個指定字詞造一個句子。</p>
+      </div>
+      <div class="card">
+        <h3>Part 2　回覆郵件</h3>
+        <p>2 題・每題 10 分鐘</p>
+        <p class="muted">閱讀信件，依指示要求回覆（例如提出幾個請求、說明或建議）。</p>
+      </div>
+      <div class="card">
+        <h3>Part 3　申論寫作</h3>
+        <p>1 題・30 分鐘</p>
+        <p class="muted">針對題目表達意見，並提出理由與例子支持論點。</p>
+      </div>
+    </div>
+
+    <div class="notice">
+      ⚠️ 每一部分時間一到會<strong>自動鎖定作答並強制進入下一部分</strong>，中途無法暫停或延長，請比照正式考試作答。
+    </div>
+
+    <button id="btn-start" class="btn-primary">開始測驗</button>
+  </section>
+
+  <!-- Part 1 -->
+  <section id="screen-part1" class="screen hidden">
+    <h2>Part 1　看圖造句　<span class="part-sub">（5 題，共 8 分鐘）</span></h2>
+    <div class="official-directions"><strong>Directions:</strong> Write ONE sentence based on each picture. You must use the TWO given words or phrases in your sentence — you may change their word forms and use them in any order. You have 8 minutes to complete all 5 questions.</div>
+    <div class="qnav" id="p1-nav"></div>
+    <div id="p1-questions"></div>
+    <button id="btn-p1-done" class="btn-secondary">提前送出，進入 Part 2</button>
+  </section>
+
+  <!-- Part 2 -->
+  <section id="screen-part2" class="screen hidden">
+    <h2>Part 2　回覆郵件　<span class="part-sub" id="p2-sub"></span></h2>
+    <div class="official-directions"><strong>Directions:</strong> Read the e-mail, then write a response. Your response is scored on the quality and variety of your sentences, vocabulary, and organization. You have 10 minutes to read and answer each e-mail.</div>
+    <div id="p2-question"></div>
+    <button id="btn-p2-done" class="btn-secondary">提前送出</button>
+  </section>
+
+  <!-- Part 3 -->
+  <section id="screen-part3" class="screen hidden">
+    <h2>Part 3　申論寫作　<span class="part-sub">（30 分鐘）</span></h2>
+    <div class="official-directions"><strong>Directions:</strong> Write an essay that states, explains, and supports your opinion on the issue below. An effective response typically contains a minimum of 300 words. You have 30 minutes to plan, write, and revise your essay.</div>
+    <div id="p3-question"></div>
+    <button id="btn-p3-done" class="btn-secondary">提前送出，查看成績</button>
+  </section>
+
+  <!-- 評分中 -->
+  <section id="screen-grading" class="screen hidden">
+    <div class="spinner" id="grading-spinner"></div>
+    <p id="grading-status">評分中，請稍候...</p>
+    <div id="self-grade-panel" class="hidden"></div>
+  </section>
+
+  <!-- 結果 -->
+  <section id="screen-result" class="screen hidden">
+    <h1>測驗結果</h1>
+    <div id="result-summary"></div>
+    <div id="result-detail"></div>
+    <button id="btn-restart" class="btn-primary">重新測驗</button>
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
