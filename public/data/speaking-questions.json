@@ -1,0 +1,118 @@
+{
+  "readAloud": [
+    { "id": "r1", "text": "Thank you for calling GreenLeaf Landscaping. Our office is currently closed, but we will reopen tomorrow at eight a.m. If you would like to schedule a free consultation, please leave your name, phone number, and a brief description of your project after the tone. Our team will return your call within one business day. For urgent matters, please visit our website for emergency contact information." },
+    { "id": "r2", "text": "Welcome to Riverside Fitness Center, where health meets community. Whether you are training for a marathon or just starting your fitness journey, our certified instructors are here to guide you every step of the way. This month, new members receive a complimentary personal training session and a free water bottle. Stop by the front desk today to learn more about our membership options." },
+    { "id": "r3", "text": "Attention shoppers, Meadow Market will be closing in fifteen minutes. Please bring your final selections to the checkout counters at the front of the store. We remind you that our bakery and deli counters close ten minutes before the rest of the store. Thank you for shopping with us today, and we look forward to seeing you again soon." },
+    { "id": "r4", "text": "Good morning, and welcome aboard Flight two-thirty-four with service to Chicago. At this time, we ask that you turn off all electronic devices and secure your tray tables and seat backs in their upright position. Please make sure your carry-on luggage is stored safely in the overhead bin or under the seat in front of you. Thank you for flying with us today." },
+    { "id": "r5", "text": "This is a reminder that the quarterly staff meeting will be held this Thursday at two p.m. in Conference Room B. All department managers are required to attend and should bring a short summary of their team's progress. Light refreshments will be provided. If you are unable to attend, please notify Human Resources by Wednesday afternoon." },
+    { "id": "r6", "text": "Thank you for visiting Sunrise Books and Cafe. We are proud to feature works from local authors on the second floor of our store. Our cafe serves freshly brewed coffee and pastries from six a.m. until closing. Members of our reading club receive a ten percent discount every Tuesday. Ask any staff member for more details." }
+  ],
+
+  "questionSets": [
+    {
+      "id": "q1",
+      "context": "Imagine that a travel magazine is doing research about local restaurants. You have agreed to participate in a telephone interview about your dining habits.",
+      "questions": [
+        "How often do you eat at restaurants?",
+        "What type of restaurant do you prefer, and why?",
+        "Describe the best meal you have had recently."
+      ]
+    },
+    {
+      "id": "q2",
+      "context": "Imagine that a city planning office is doing research about public transportation. You are participating in a telephone survey.",
+      "questions": [
+        "How do you usually get to work or school?",
+        "What do you like or dislike about public transportation in your city?",
+        "Describe a change you would like to see in your city's transportation system."
+      ]
+    },
+    {
+      "id": "q3",
+      "context": "Imagine that a fitness magazine is doing research on exercise habits. You have agreed to answer some questions over the phone.",
+      "questions": [
+        "How often do you exercise each week?",
+        "What kind of exercise do you enjoy the most, and why?",
+        "Describe your ideal way to stay healthy and active."
+      ]
+    },
+    {
+      "id": "q4",
+      "context": "Imagine that a friend is planning to visit your city for the first time. You are having a phone conversation about what to do there.",
+      "questions": [
+        "What is the best time of year to visit your city?",
+        "What is one place you would recommend visiting, and why?",
+        "Describe what a perfect day in your city would look like for a visitor."
+      ]
+    }
+  ],
+
+  "infoSets": [
+    {
+      "id": "i1",
+      "context": "Hello, I'm calling about the workshop on digital marketing I saw advertised online. I was hoping you could give me some information.",
+      "title": "DIGITAL MARKETING WORKSHOP",
+      "info": [
+        "Date: March 14",
+        "Location: Downtown Convention Center, Room 220",
+        "9:00 A.M.  Social Media Strategy — Room 220",
+        "11:00 A.M.  Email Marketing Basics — Room 214  OR  Content Creation — Room 218",
+        "12:30 P.M.  Lunch (not included in registration fee)",
+        "2:00 P.M.  Analytics Workshop — Room 220",
+        "4:00 P.M.  Q&A Panel",
+        "Registration Fee: General $60, Students $40"
+      ],
+      "questions": [
+        "Could you tell me what time the workshop starts and where it will be held?",
+        "How much does the workshop cost?",
+        "I might need to leave early. Could you give me information about the morning sessions, before lunch?"
+      ]
+    },
+    {
+      "id": "i2",
+      "context": "Hi, I'm calling about the community garden plots I saw listed on your website. Could you give me some more details?",
+      "title": "RIVERBEND COMMUNITY GARDEN",
+      "info": [
+        "Plot Sizes: Small (4x4 ft) — $25/season",
+        "Plot Sizes: Large (8x8 ft) — $45/season",
+        "Season: April 1 to October 31",
+        "Included: Water access, tool shed use, compost bin access",
+        "Orientation Meeting: Every Saturday at 10 A.M.",
+        "Contact: Garden Office, open Tuesday–Saturday, 9 A.M.–3 P.M."
+      ],
+      "questions": [
+        "Could you tell me the prices for the different plot sizes?",
+        "What is included with the plot rental?",
+        "I can only come on weekends. Could you tell me about the orientation meeting and when the garden office is open?"
+      ]
+    },
+    {
+      "id": "i3",
+      "context": "Hello, I saw your ad for the used car sale this weekend and I had a few questions.",
+      "title": "WEEKEND USED CAR SALE — Hilltop Auto",
+      "info": [
+        "Dates: Saturday & Sunday, 9 A.M.–6 P.M.",
+        "Featured Vehicles: Sedans (from $8,000)",
+        "Featured Vehicles: SUVs (from $12,000)",
+        "Featured Vehicles: Trucks (from $15,000)",
+        "Special Offer: Free 3-month warranty on all vehicles this weekend only",
+        "Financing: Available on-site, approval within 30 minutes",
+        "Location: 220 Hilltop Road"
+      ],
+      "questions": [
+        "What are your hours for the sale this weekend, and where are you located?",
+        "What is the special offer for this weekend?",
+        "I'm interested in financing. Could you tell me more about how that process works?"
+      ]
+    }
+  ],
+
+  "opinions": [
+    { "id": "o1", "prompt": "Some people prefer to work in a team, while others prefer to work alone. Which do you prefer? Give reasons for your opinion." },
+    { "id": "o2", "prompt": "Do you think it is better for people to live in a big city or a small town? Give reasons for your opinion." },
+    { "id": "o3", "prompt": "Some people think it is important to learn a foreign language. What is your opinion on this? Give reasons to support your answer." },
+    { "id": "o4", "prompt": "Do you agree or disagree that students should have homework every day? Give reasons for your opinion." },
+    { "id": "o5", "prompt": "Some people prefer to shop in physical stores, while others prefer to shop online. What is your opinion? Give reasons for your answer." },
+    { "id": "o6", "prompt": "Do you think companies should allow employees to choose their own working hours? Give reasons for your opinion." }
+  ]
+}

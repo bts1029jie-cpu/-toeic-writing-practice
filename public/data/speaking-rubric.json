@@ -1,0 +1,71 @@
+{
+  "readAloud": {
+    "name": "Part 1：朗讀短文",
+    "questionCount": 2,
+    "prepSec": 45,
+    "speakSec": 45,
+    "maxScorePerItem": 3,
+    "levels": [
+      { "score": 3, "label": "3 分", "desc": "發音、語調與重音幾乎完全自然，朗讀流暢且用字準確。" },
+      { "score": 2, "label": "2 分", "desc": "發音、語調或重音大致自然，但有明顯錯誤，不過不影響理解。" },
+      { "score": 1, "label": "1 分", "desc": "發音、語調或重音問題頻繁，導致朗讀內容難以理解。" },
+      { "score": 0, "label": "0 分", "desc": "沒有作答、以非英文回答、或內容與原文完全無關。" }
+    ]
+  },
+  "describePicture": {
+    "name": "Part 2：看圖敘述",
+    "questionCount": 2,
+    "prepSec": 45,
+    "speakSec": 30,
+    "maxScorePerItem": 3,
+    "levels": [
+      { "score": 3, "label": "3 分", "desc": "句型結構與字彙恰當且有變化，發音與語調清楚，描述切題且具體詳細。" },
+      { "score": 2, "label": "2 分", "desc": "文法、字彙、發音或語調有些錯誤，但描述大致可以理解且切題。" },
+      { "score": 1, "label": "1 分", "desc": "描述非常有限、大部分離題、或錯誤嚴重到難以理解。" },
+      { "score": 0, "label": "0 分", "desc": "沒有作答、以非英文回答、或內容與圖片完全無關。" }
+    ]
+  },
+  "respondQuestions": {
+    "name": "Part 3：回答問題",
+    "questionCount": 3,
+    "prepSec": 3,
+    "speakSecList": [15, 15, 30],
+    "maxScorePerItem": 3,
+    "levels": [
+      { "score": 3, "label": "3 分", "desc": "回應切題、完整且組織清楚，文法、字彙與發音皆恰當。" },
+      { "score": 2, "label": "2 分", "desc": "回應切題但不夠完整，或有明顯語言錯誤，但不影響理解。" },
+      { "score": 1, "label": "1 分", "desc": "回應只有部分切題，或因語言錯誤而難以理解。" },
+      { "score": 0, "label": "0 分", "desc": "沒有作答、以非英文回答、或內容與問題完全無關。" }
+    ]
+  },
+  "respondInfo": {
+    "name": "Part 4：依資訊回答問題",
+    "questionCount": 3,
+    "readSec": 45,
+    "prepSec": 3,
+    "speakSecList": [15, 15, 30],
+    "maxScorePerItem": 3,
+    "levels": [
+      { "score": 3, "label": "3 分", "desc": "準確運用資料中的相關資訊回答，回應切題、完整且組織清楚。" },
+      { "score": 2, "label": "2 分", "desc": "運用了部分相關資訊，但回應不完整或有明顯錯誤。" },
+      { "score": 1, "label": "1 分", "desc": "對資料內容理解有限，或回應難以理解。" },
+      { "score": 0, "label": "0 分", "desc": "沒有作答、以非英文回答、或內容與問題完全無關。" }
+    ]
+  },
+  "opinion": {
+    "name": "Part 5：表達意見",
+    "questionCount": 1,
+    "prepSec": 45,
+    "speakSec": 60,
+    "maxScorePerItem": 5,
+    "levels": [
+      { "score": 5, "label": "5 分", "desc": "意見清楚，有充分的理由與例子支持，組織良好，發音、文法與字彙表現佳。" },
+      { "score": 4, "label": "4 分", "desc": "意見清楚且大致有支持論述，組織大致良好，少量語言錯誤不影響理解。" },
+      { "score": 3, "label": "3 分", "desc": "有表達意見但論述支持有限或發展不足，偶有錯誤可能造成理解困難。" },
+      { "score": 2, "label": "2 分", "desc": "意見不清楚或支持薄弱，頻繁的錯誤讓理解變得困難。" },
+      { "score": 1, "label": "1 分", "desc": "幾乎沒有清楚的意見或支持論述，錯誤嚴重且頻繁，明顯影響理解。" },
+      { "score": 0, "label": "0 分", "desc": "沒有作答、以非英文回答、或內容與題目完全無關。" }
+    ]
+  },
+  "scaleNote": "TOEIC Speaking 官方換算為 0-200 分量表，是依照口說熟練度等級整體評定，並非各題原始分數直接加總。本系統以官方各題型評分標準的分項給分呈現，僅供練習參考，實際換算與分數以 ETS 官方為準。"
+}

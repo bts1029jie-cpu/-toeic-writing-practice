@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>TOEIC Writing 模擬測驗</title>
+<title>TOEIC Speaking &amp; Writing 模擬測驗</title>
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <header id="top-bar">
-  <div class="brand">TOEIC<span>Writing</span> 模擬測驗</div>
+  <div class="brand">TOEIC<span>Speaking &amp; Writing</span> 模擬測驗</div>
   <div id="timer-box" class="hidden">
     <span id="timer-label">剩餘時間</span>
     <span id="timer-clock">00:00</span>
@@ -18,8 +18,26 @@
 
 <main id="app">
 
-  <!-- 開始畫面 -->
-  <section id="screen-start" class="screen">
+  <!-- 模式選擇 -->
+  <section id="screen-home" class="screen">
+    <h1>TOEIC Speaking &amp; Writing 模擬測驗</h1>
+    <p class="lead">選擇要練習的測驗，全程計時、時間到自動結束並即時 AI 評分。</p>
+    <div class="mode-cards">
+      <div class="mode-card" id="mode-writing">
+        <h3>✍️ Writing 寫作測驗</h3>
+        <p class="muted">看圖造句、回覆郵件、申論寫作，共 3 大題，約 1 小時。</p>
+        <button class="btn-primary">進入寫作測驗</button>
+      </div>
+      <div class="mode-card" id="mode-speaking">
+        <h3>🎙️ Speaking 口說測驗</h3>
+        <p class="muted">朗讀短文、看圖敘述、回答問題、依資訊回答、表達意見，共 5 大題，約 20 分鐘，需要麥克風。</p>
+        <button class="btn-primary">進入口說測驗</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 寫作開始畫面 -->
+  <section id="screen-start" class="screen hidden">
     <h1>TOEIC Writing 模擬測驗</h1>
     <p class="lead">完全比照官方多益寫作測驗架構，全程計時、時間到自動結束並即時 AI 評分。</p>
 
@@ -85,11 +103,76 @@
     <h1>測驗結果</h1>
     <div id="result-summary"></div>
     <div id="result-detail"></div>
-    <button id="btn-restart" class="btn-primary">重新測驗</button>
+    <button id="btn-restart" class="btn-primary">回首頁</button>
+  </section>
+
+  <!-- 口說開始畫面 -->
+  <section id="screen-speaking-start" class="screen hidden">
+    <h1>TOEIC Speaking 模擬測驗</h1>
+    <p class="lead">完全比照官方多益口說測驗架構，每一小題都有「準備時間」與「作答時間」兩段倒數，時間到自動停止錄音並進入下一題。</p>
+
+    <div class="structure-cards">
+      <div class="card">
+        <h3>Part 1　朗讀短文</h3>
+        <p>2 題・各準備 45 秒／作答 45 秒</p>
+      </div>
+      <div class="card">
+        <h3>Part 2　看圖敘述</h3>
+        <p>2 題・各準備 45 秒／作答 30 秒</p>
+      </div>
+      <div class="card">
+        <h3>Part 3　回答問題</h3>
+        <p>3 題・各準備 3 秒／作答 15、15、30 秒</p>
+      </div>
+      <div class="card">
+        <h3>Part 4　依資訊回答問題</h3>
+        <p>先讀 45 秒資料，3 題・各準備 3 秒／作答 15、15、30 秒</p>
+      </div>
+      <div class="card">
+        <h3>Part 5　表達意見</h3>
+        <p>1 題・準備 45 秒／作答 60 秒</p>
+      </div>
+    </div>
+
+    <div class="notice">
+      ⚠️ 每一小題時間一到會<strong>自動停止錄音並強制進入下一題</strong>，中途無法暫停或重錄，請比照正式考試作答。需要允許瀏覽器使用麥克風。
+    </div>
+
+    <p id="mic-error" class="mic-error hidden"></p>
+    <button id="btn-speaking-start" class="btn-primary">允許麥克風並開始測驗</button>
+  </section>
+
+  <!-- 口說：朗讀短文 / 看圖敘述 / 回答問題 / 依資訊回答問題 / 表達意見 共用畫面結構 -->
+  <section id="screen-speak" class="screen hidden">
+    <h2 id="speak-title"></h2>
+    <div class="official-directions" id="speak-directions"></div>
+    <div id="speak-content" class="q-card"></div>
+    <div class="speak-phase-box" id="speak-phase-box">
+      <span id="speak-phase-label">準備時間</span>
+      <span id="speak-phase-clock">00:00</span>
+    </div>
+    <div class="recording-indicator hidden" id="recording-indicator">
+      <span class="rec-dot"></span> 錄音中...
+    </div>
+  </section>
+
+  <!-- 口說評分中 -->
+  <section id="screen-speaking-grading" class="screen hidden">
+    <div class="spinner"></div>
+    <p id="speaking-grading-status">評分中，請稍候...</p>
+  </section>
+
+  <!-- 口說結果 -->
+  <section id="screen-speaking-result" class="screen hidden">
+    <h1>口說測驗結果</h1>
+    <div id="speaking-result-summary"></div>
+    <div id="speaking-result-detail"></div>
+    <button id="btn-speaking-restart" class="btn-primary">回首頁</button>
   </section>
 
 </main>
 
 <script src="app.js"></script>
+<script src="speaking.js"></script>
 </body>
 </html>

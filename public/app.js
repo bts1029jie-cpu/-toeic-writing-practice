@@ -407,11 +407,12 @@ async function init() {
   QUESTIONS = q;
   RUBRIC = r;
 
+  $("#mode-writing").addEventListener("click", () => showScreen("#screen-start"));
   $("#btn-start").addEventListener("click", startExam);
   $("#btn-p1-done").addEventListener("click", finishPart1);
   $("#btn-p2-done").addEventListener("click", finishPart2Question);
   $("#btn-p3-done").addEventListener("click", finishPart3);
-  $("#btn-restart").addEventListener("click", () => showScreen("#screen-start"));
+  $("#btn-restart").addEventListener("click", () => showScreen("#screen-home"));
 }
 
 init();
